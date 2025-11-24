@@ -1,0 +1,70 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+
+
+<head>
+    <!-- meta tags -->
+    	<!-- Meta -->
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="author" content="Aaron Home Health Care Services">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1">
+	<meta name="description"
+		content="Aaron Home Health Care Services our goal is to support your health journey through reliable, compassionate, and professional services that prioritize your comfort and well-being. Whether you are recovering from an illness or simply need extra support, we are here for you—every step of the way.">
+	<meta name="keywords"
+		content="home health care, nursing services, personal care, recovery care, companion care, non-medical care, in-home care, caregivers, Aaron health services, elderly care, RN, CNA, LPN, HHA">
+    <!-- Open Graph (for social media like Facebook, LinkedIn) -->
+	<meta property="og:title" content="Aaron Home Health Care Services">
+	<meta property="og:description"
+		content="Compassionate and skilled in-home care services. Available 24/7. Free consultations.">
+	<meta property="og:image" content="https://aaron.gilgaltech.com/static/img/custom/sliders/slider2.webp">
+	<meta property="og:url" content="https://aaron.gilgaltech.com">
+	<meta property="og:type" content="website">
+
+     <!-- Twitter Card -->
+	<meta name="twitter:card" content="summary_large_image">
+	<meta name="twitter:title" content="Aaron Home Health Care Services">
+	<meta name="twitter:description" content="Personalized in-home medical and non-medical care. Staffed with compassionate professionals.">
+	<meta name="twitter:image" content="https://aaron.gilgaltech.com/static/img/custom/sliders/slider2.webp">
+
+
+
+	
+	<!-- Page Title -->
+	<title>Aaron Homes Health Services - 24/7 In-Home Medical & Personal Care</title>
+
+    <!-- favicon -->
+    <link rel="icon" type="image/x-icon" href="{% static 'img/custom/favicon.png' %}">
+
+    <!-- css -->
+    <link rel="stylesheet" href="{% static 'css/bootstrap.min.css' %}">
+	<link rel="stylesheet" href="https://site-assets.fontawesome.com/releases/v6.7.2/css/all.css">
+    <link rel="stylesheet" href="{% static 'css/all-fontawesome.min.css' %}">
+    <link rel="stylesheet" href="{% static 'css/animate.min.css' %}">
+    <link rel="stylesheet" href="{% static 'css/magnific-popup.min.css' %}">
+    <link rel="stylesheet" href="{% static 'css/owl.carousel.min.css' %}">
+    <link rel="stylesheet" href="{% static 'css/nice-select.min.css' %}">
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+
+	
+
+</head>
+
+<body>
+
+    {% include 'includes/header.html' %}
+
+    <main class="main">
+        {% block content %}
+
+
+        {% endblock %}
+
+
+    </main>
+
+
+
+    {% include 'includes/footer.html' %}

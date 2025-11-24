@@ -1,0 +1,104 @@
+{% load static %}
+
+{% load custom_tags %}
+
+
+
+<body class="home-2">
+
+    <!-- preloader -->
+    <!-- <div class="preloader">
+        <div class="loader-ripple">
+            <div></div>
+            <div></div>
+        </div>
+    </div> -->
+    <!-- preloader end -->
+
+
+    <!-- header area -->
+    <header class="header">
+
+        <!-- header top -->
+        <div class="header-top">
+            <div class="container">
+                <div class="header-top-wrap">
+                    <div class="header-top-left">
+                        <div class="header-top-list">
+                            <ul>
+                                <li><a href="mailto:info@aaronhhcs.com"><i class="far fa-envelopes"></i>
+                                        <span >info@aaronhhcs.com</span></a></li>
+                                <li ><a href="tel:+14105567799"><i class="far fa-phone-volume"></i>+1 (410) 556-7799</a>
+                                </li>
+                                <li><a href="#"><i class="far fa-alarm-clock"></i> 24/7</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="header-top-right header-social-hide-on-small">
+                      
+                        <div class="header-top-social">
+                            <span>Follow Us: </span>
+                            <a href="#"><i class=" fab fa-facebook"></i></a>
+                         
+                            <a href="#"><i class=" fab fa-instagram"></i></a>
+                         
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- header top end -->
+
+        <!-- navbar -->
+        <div class="main-navigation">
+            <nav class="navbar navbar-expand-lg">
+                <div class="container position-relative">
+                    <a class="navbar-brand" href="{% url 'home' %}" >
+                        <img src="{% static 'img/custom/logo.png' %}" alt="logo">
+                    </a>
+                    <div class="mobile-menu-right">
+                      
+                        <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas"
+                            data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar"
+                            aria-label="Toggle navigation">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </button>
+                    </div>
+                    <div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasNavbar"
+                        aria-labelledby="offcanvasNavbarLabel">
+                        <div class="offcanvas-header">
+                            <a href="{% url 'home' %}" class="offcanvas-brand" id="offcanvasNavbarLabel">
+                                <img src="{% static 'img/custom/logo.png' %}" alt="logo">
+                            </a>
+                            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"><i
+                                    class="far fa-xmark"></i></button>
+                        </div>
+                        <div class="offcanvas-body gap-xl-4">
+                            <ul class="navbar-nav justify-content-center flex-grow-1">
+                                <li class="nav-item"><a class="nav-link {% if request.path == '/' %}active{% endif %}" href="{% url 'home' %}">Home</a></li>
+                                <li class="nav-item"><a class="nav-link {% if request.path == '/about/' %}active{% endif %}" href="{% url 'about' %}">About Us</a></li>
+                                <li class="nav-item"><a class="nav-link {% if request.path|startswith:'/service' %}active{% endif %}" href="{% url 'services' %}">Our Services</a></li> 
+                                <li class="nav-item"><a class="nav-link {% if request.path == '/contact/' %}active{% endif %}" href="{% url 'contact' %}">Contact</a></li>
+                            </ul>
+                            <!-- nav-right -->
+                            <div class="nav-right">
+                             
+                                <div class="nav-btn">
+                                    <a href="{% url 'contact' %}" class="theme-btn2">Let's Talk<i
+                                            class="fas fa-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+        </div>
+        <!-- navbar end-->
+
+    </header>
+    <!-- header area end -->
+
+
+

@@ -1,0 +1,29 @@
+[
+  { "model": "app.servicebullet", "pk": 1, "fields": { "service": 1, "text": "Bathing, Grooming & Dressing." } },
+  { "model": "app.servicebullet", "pk": 2, "fields": { "service": 1, "text": "Toileting Assistance" } },
+  { "model": "app.servicebullet", "pk": 3, "fields": { "service": 1, "text": "Meal Preparation" } },
+  { "model": "app.servicebullet", "pk": 4, "fields": { "service": 1, "text": "Ambulation & Mobility Support" } },
+  { "model": "app.servicebullet", "pk": 5, "fields": { "service": 1, "text": "Light Housekeeping" } },
+  { "model": "app.servicebullet", "pk": 6, "fields": { "service": 1, "text": "Medication Reminders" } },
+  { "model": "app.servicebullet", "pk": 7, "fields": { "service": 1, "text": "Transportation and Errands" } },
+
+  { "model": "app.servicebullet", "pk": 8, "fields": { "service": 2, "text": "Live-In or Hourly Care." } },
+  { "model": "app.servicebullet", "pk": 9, "fields": { "service": 2, "text": "Personal Assistance." } },
+  { "model": "app.servicebullet", "pk": 10, "fields": { "service": 2, "text": "Safety Supervision." } },
+  { "model": "app.servicebullet", "pk": 11, "fields": { "service": 2, "text": "Observation & Reporting." } },
+
+  { "model": "app.servicebullet", "pk": 12, "fields": { "service": 3, "text": "Live-In or Hourly Care." } },
+  { "model": "app.servicebullet", "pk": 13, "fields": { "service": 3, "text": "Personal Assistance." } },
+  { "model": "app.servicebullet", "pk": 14, "fields": { "service": 3, "text": "Safety Supervision." } },
+  { "model": "app.servicebullet", "pk": 15, "fields": { "service": 3, "text": "Observation & Reporting." } },
+
+  { "model": "app.servicebullet", "pk": 16, "fields": { "service": 4, "text": "Skilled Nursing Visits." } },
+  { "model": "app.servicebullet", "pk": 17, "fields": { "service": 4, "text": "Medication Setup & Administration." } },
+  { "model": "app.servicebullet", "pk": 18, "fields": { "service": 4, "text": "Wound & Ostomy Care." } },
+  { "model": "app.servicebullet", "pk": 19, "fields": { "service": 4, "text": "Tube Feeding." } },
+  { "model": "app.servicebullet", "pk": 20, "fields": { "service": 4, "text": "Pain Management." } },
+  { "model": "app.servicebullet", "pk": 21, "fields": { "service": 4, "text": "Patient Monitoring." } },
+  { "model": "app.servicebullet", "pk": 22, "fields": { "service": 4, "text": "Injections & IV Medication." } },
+  { "model": "app.servicebullet", "pk": 23, "fields": { "service": 4, "text": "Care Coordination." } },
+  { "model": "app.servicebullet", "pk": 24, "fields": { "service": 4, "text": "Clinical Evaluations" } }
+]

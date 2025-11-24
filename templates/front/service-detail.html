@@ -1,0 +1,93 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+
+
+<!-- breadcrumb -->
+          {% include 'includes/breadcrumb-bg.html' %}
+            <div class="container">
+                <h2 class="breadcrumb-title">{{ service.title }}</h2>
+                <ul class="breadcrumb-menu">
+                    <li><a href="{% url 'home' %}">Home</a></li>
+                    <li class="active">{{ service.title }}</li>
+                </ul>
+            </div>
+        </div>
+        <!-- breadcrumb end -->
+
+
+        <!-- service single -->
+        <div class="service-single py-120">
+            <div class="container">
+                <div class="service-single-wrap">
+                    <div class="row">
+                       
+                        <div class="col-xl-8 col-lg-8">
+                            <div class="service-details">
+                                <div class="mb-30">
+                                    {% if service.image %}
+                                        <img src="{{service.image.url}}" alt="{{ service.title }}">
+
+                                    {% else %}
+                                        <img src="{% static 'img/custom/sliders/slider2.webp' %}" alt="thumb">
+
+                                    {% endif %}
+                                   
+                                </div>
+                              <div class="content">
+                                    <h3 class="mb-20">{{ service.title }}</h3>
+
+                                    <p class="mb-20">
+                                        {{ service.description }}
+                                    </p>
+
+                                    {% if bullets %}
+                                    <div class="my-4">
+                                        <div class="mb-3">
+                                            <h3 class="mb-3">What This Service Includes</h3>
+                                            <p>
+                                                We offer a range of personalized and supportive care tasks under this service. Here are some of the key activities and responsibilities our team can assist with to ensure safety, comfort, and overall well-being:
+                                            </p>
+                                        </div>
+
+                                        <ul class="list">
+                                            {% for bullet in bullets %}
+                                            <li><i class="far fa-check-double text-success me-2"></i>{{ bullet.text }}</li>
+                                            {% endfor %}
+                                        </ul>
+                                    </div>
+                                    {% endif %}
+                                </div>
+
+                            </div>
+                        </div>
+
+                         <div class="col-xl-4 col-lg-4">
+                            <div class="service-sidebar">
+                                <div class="widget">
+                                    <h4 class="title">All Services</h4>
+                                    <div class="category">
+                                        {% for singleservice in services %}
+                                          <a href="{{ singleservice.get_service_url }}"><i class="far fa-angle-double-right"></i>{{singleservice.title}}</a>
+                                       
+                                        {% endfor %}
+                                    </div>
+                                </div>
+                               
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- service single end -->
+
+
+
+
+
+
+
+
+{% endblock %}

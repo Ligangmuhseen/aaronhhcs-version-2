@@ -1,0 +1,110 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+
+
+
+
+
+        <!-- breadcrumb -->
+       {% include 'includes/breadcrumb-bg.html' %}
+            <div class="container">
+                <h2 class="breadcrumb-title">Our Services</h2>
+                <ul class="breadcrumb-menu">
+                    <li><a href="{% url 'home' %}">Home</a></li>
+                    <li class="active">Our Services</li>
+                </ul>
+            </div>
+        </div>
+        <!-- breadcrumb end -->
+
+
+        <!-- service area -->
+        <div class="service-area2 event-area py-120">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-8 mx-auto">
+                        <div class="site-heading text-center">
+                            <span class="site-title-tagline"><i class="far fa-house-chimney-heart"></i>Here’s how we help</span>
+                            <h2 class="site-title">We Believe Everyone Deserves <span>Our Quality Care</span></h2>
+                        </div>
+                    </div>
+                </div>
+                <div class="row g-4">
+                    {% comment%}
+                     {% for service in services %}
+                        <div class="col-md-6 col-lg-4 d-flex flex-column">
+                            <div class="service-item h-100 wow fadeInUp" data-wow-delay=".{{ forloop.counter0 }}s">
+                                <span class="count">{{ forloop.counter|add:"0"|stringformat:"02d" }}</span>
+                                
+                                <div class="service-img">
+                                    {% if service.image %}
+                                        <img src="{{ service.image.url }}" alt="{{ service.title }}">
+                                    {% else %}
+                                        <img src="{% static 'img/custom/sliders/slider2.webp' %}" alt="{{ service.title }}">
+                                    {% endif %}
+                                </div>
+
+                                <div class="service-info">
+                                    <div class="service-icon">
+                                        <i class="{{ service.icon_class }}"></i>
+                                    </div>
+                                    <div class="service-content">
+                                        <h4 class="service-title">
+                                            <a href="{{service.get_service_url }}">{{ service.title }}</a>
+                                        </h4>
+                                        <p class="service-text" style="text-align: justify;word-spacing:3px;">
+                                            {{ service.description|truncatechars:100 }}
+                                        </p>
+                                        <a href="{{service.get_service_url }}" class="theme-btn">
+                                            Details <i class="fas fa-arrow-right"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        {% endfor %}
+                        {% endcomment%}
+
+
+
+                 {% for service in services %}    
+                    <div class="col-md-6">
+                        <div class="event-item wow fadeInUp" data-wow-delay=".{{ forloop.counter0 }}s">
+                          
+                             <div class="service-icon">
+                                        <i class="{{ service.icon_class }}"></i>
+                            </div>
+
+                        
+                            <div class="event-content">
+                              
+                             
+                                <h4 class="event-title"><a href="{{service.get_service_url }}">{{ service.title }}</a></h4>
+                                <p>{{ service.description|truncatewords:18 }}</p>
+                                <a href="{{service.get_service_url }}" class="theme-btn">Details<i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                {% endfor %}    
+                   
+                    
+                   
+                 
+                  
+                </div>
+            </div>
+        </div>
+        <!-- service area end -->
+
+
+
+
+
+
+
+
+
+
+{% endblock %}

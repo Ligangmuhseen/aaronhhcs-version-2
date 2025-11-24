@@ -1,0 +1,50 @@
+[
+  {
+    "model": "app.service",
+    "pk": 1,
+    "fields": {
+      "title": "Personal & Recovery Care",
+      "slug": "personal-recovery-care",
+      "description": "Our Personal & Recovery Care service offers comprehensive support with activities of daily living such as bathing, grooming, dressing, and toileting. We also assist with meal preparation, light housekeeping, medication reminders, and mobility support. Designed for individuals recovering from illness or surgery, this service ensures comfort and dignity at home while promoting faster recovery and independence.",
+      "image": null,
+      "icon_class": "fas fa-heartbeat",
+      "order": 1
+    }
+  },
+  {
+    "model": "app.service",
+    "pk": 2,
+    "fields": {
+      "title": "Non Medical Care",
+      "slug": "non-medical-care",
+      "description": "Our Non Medical Care service provides essential everyday support including live-in or hourly care, personal assistance, safety supervision, and observation & reporting. We help clients with housekeeping, personal hygiene, and companionship, ensuring they remain comfortable, secure, and engaged in their own homes without the need for clinical treatment.",
+      "image": null,
+      "icon_class": "fas fa-hands-helping",
+      "order": 2
+    }
+  },
+  {
+    "model": "app.service",
+    "pk": 3,
+    "fields": {
+      "title": "Companion Care",
+      "slug": "companion-care",
+      "description": "Our Companion Care service focuses on emotional well-being and social connection. Caregivers provide friendly companionship, help with daily routines, supervise safety, and encourage social interaction through engaging activities and community outings. This service is ideal for seniors or individuals seeking mental and emotional support to combat loneliness and maintain a fulfilling lifestyle.",
+      "image": null,
+      "icon_class": "fas fa-user-friends",
+      "order": 3
+    }
+  },
+  {
+    "model": "app.service",
+    "pk": 4,
+    "fields": {
+      "title": "Medical Home Nursing Services",
+      "slug": "medical-home-nursing-services",
+      "description": "Our Medical Home Nursing Services deliver clinical care in the comfort of your home, provided by licensed professionals such as RNs and LPNs. Services include skilled nursing visits, wound and ostomy care, pain management, medication setup and administration, injections and IV therapy, tube feeding, and ongoing health monitoring. We also offer care coordination and clinical evaluations tailored to each patient’s unique health needs.",
+      "image": null,
+      "icon_class": "fas fa-user-nurse",
+      "order": 4
+    }
+  }
+]

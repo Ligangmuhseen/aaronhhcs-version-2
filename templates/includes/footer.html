@@ -1,0 +1,169 @@
+{% load static %}  
+
+
+
+
+   
+
+
+  
+  <!-- footer area -->
+    <footer class="footer-area">
+        <div class="footer-shape" style="background-image: url({% static 'img/custom/footer/04.png' %})"></div>
+        <div class="footer-widget">
+            <div class="container">
+                <div class="footer-widget-wrap pt-100 pb-80">
+                    <div class="row g-4">
+                        <div class="col-lg-4">
+                            <div class="footer-widget-box about-us">
+                                <a href="{% url 'home' %}" class="footer-logo">
+                                    <img src="{% static 'img/custom/logo.png' %}" alt="logo">
+                                </a>
+                                <p class="mb-4 w-100">
+                                    Aaron Homes Health Services, Compassionate and Professional Care Where you are most Comfortable - At Home
+                                </p>
+                                <div class="footer-newsletter">
+                                    <h6>Subscribe Our Newsletter</h6>
+                                    <div class="newsletter-form">
+                                        <form action="#">
+                                            <div class="form-group">
+                                                <div class="form-icon">
+                                                    <i class="far fa-envelopes"></i>
+                                                    <input type="email" class="form-control" placeholder="Your Email">
+                                                    <button class="theme-btn" type="submit">
+                                                        Subscribe <span class="far fa-paper-plane"></span>
+                                                    </button>
+                                                </div>
+                                            </div>
+                                        </form>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-6 col-lg-2">
+                            <div class="footer-widget-box list">
+                                <h4 class="footer-widget-title">Quick Links</h4>
+                                <ul class="footer-list">
+                                    <li><a href="{% url 'home' %}"><i class="far fa-angle-double-right"></i>Home</a>
+                                    </li>
+                                    <li><a href="{% url 'services' %}"><i class="far fa-angle-double-right"></i>Our Services</a></li>
+                                   
+                                    <li><a href="{% url 'about' %}"><i class="far fa-angle-double-right"></i>About Us</a></li>
+                                    
+                                     <li><a href="{% url 'faqs' %}"><i class="far fa-angle-double-right"></i>Faqs</a>
+                                    <li><a href="{% url 'contact' %}"><i class="far fa-angle-double-right"></i>Contact Us</a>
+                                    </li>
+                                    
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="col-6 col-lg-3">
+                            <div class="footer-widget-box list">
+                                <h4 class="footer-widget-title">Services</h4>
+                                <ul class="footer-list">
+                                    {% for service in footer_services %}
+                                       <li><a href="{{ service.get_service_url }}"><i class="far fa-angle-double-right"></i> {{ service.title }} </a></li>
+
+                                    {% endfor %}
+                                    
+                                   
+                                    
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="col-lg-3">
+                            <div class="footer-widget-box">
+                                <h4 class="footer-widget-title">Get In Touch</h4>
+                                <ul class="footer-contact">
+                                    <li>
+                                        <div class="icon">
+                                            <i class="far fa-location-dot"></i>
+                                        </div>
+                                        <div class="content">
+                                            <h6>Our Address</h6>
+                                            <p class="mb-0">Maryland, United States.</p>
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <div class="icon">
+                                            <i class="far fa-phone"></i>
+                                        </div>
+                                        <div class="content">
+                                            <h6>Call Us</h6>
+                                            <a href="tel:+14105567799">+1 (410) 556-7799</a>
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <div class="icon">
+                                            <i class="far fa-envelope"></i>
+                                        </div>
+                                        <div class="content">
+                                            <h6>Mail Us</h6>
+                                            <a
+                                                href="mailto:info@aaronhhcs.com"><span> info@aaronhhcs.com</span></a>
+                                        </div>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="container">
+            <div class="copyright">
+                <div class="row">
+                    <div class="col-md-6 align-self-center">
+                        <p class="copyright-text">
+                            &copy; Copyright <span id="date"></span> <a href="{% url 'home' %}"> Aaron  </a> All Rights Reserved.
+                        </p>
+                    </div>
+                    <div class="col-md-6 align-self-center">
+                        <ul class="footer-social">
+                            <li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
+                            <li><a href="#"><i class="fab fa-instagram"></i></a></li>
+                          
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- footer area end -->
+
+
+    <!-- scroll-top -->
+    <a href="#" id="scroll-top"><i class="far fa-arrow-up"></i></a>
+    <!-- scroll-top end -->
+
+
+    <!-- js -->
+    <!-- <script data-cfasync="false" src="../cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script> -->
+    <script src="{% static 'js/jquery-3.7.1.min.js' %}"></script>
+    <script src="{% static 'js/modernizr.min.js' %}"></script>
+    <script src="{% static 'js/bootstrap.bundle.min.js' %}"></script>
+    <script src="{% static 'js/imagesloaded.pkgd.min.js' %}"></script>
+    <script src="{% static 'js/jquery.magnific-popup.min.js' %}"></script>
+    <script src="{% static 'js/isotope.pkgd.min.js' %}"></script>
+    <script src="{% static 'js/jquery.appear.min.js' %}"></script>
+    <script src="{% static 'js/jquery.easing.min.js' %}"></script>
+    <script src="{% static 'js/owl.carousel.min.js' %}"></script>
+    <script src="{% static 'js/counter-up.js' %}"></script>
+    <script src="{% static 'js/jquery.nice-select.min.js' %}"></script>
+    <script src="{% static 'js/wow.min.js' %}"></script>
+    <script src="https://www.google.com/recaptcha/api.js" async defer></script>
+    <!-- Core GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+
+    <!-- ScrollTrigger plugin -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+    <script src="{% static 'js/contact-form.js' %}"></script>
+    <script src="{% static 'js/my-custom-gasp.js' %}"></script>
+    <script src="{% static 'js/main.js' %}"></script>
+
+</body>
+
+
+
+</html>

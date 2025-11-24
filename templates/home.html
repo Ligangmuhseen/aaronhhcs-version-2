@@ -1,0 +1,450 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+
+
+  <!-- hero area -->
+        <div class="hero-section">
+            <div class="hero-slider owl-carousel">
+                <div class="hero-single" style="background-image: url({% static 'img/custom/sliders/slider1.webp' %});">
+                    <div class="hero-image-blocks">
+    <div class="block left-block"></div>
+    <div class="block middle-block"></div>
+    <div class="block right-block"></div>
+  </div>
+                    <div class="container">
+                        <div class="row align-items-center">
+                            <div class="col-md-12 col-lg-6">
+                                <div class="hero-content">
+                                    <h6 class="hero-sub-title" data-animation="fadeInUp" data-delay=".25s">
+                                        <i class="far fa-house-chimney-heart"></i>Our Mission, Your Wellness.
+                                    </h6>
+                                    <h1 class="hero-title" data-animation="fadeInRight" data-delay=".50s">
+                                       Healthcare   <span>That Honors</span> Dignity and
+														Independence
+                                    </h1>
+                                    <p data-animation="fadeInLeft" data-delay=".75s">
+                                        We provide care that respects<br>
+													your choices, supports your independence,<br>
+                                                    and strengthens your well-being.
+                                    </p>
+                                    <div class="hero-btn" data-animation="fadeInUp" data-delay="1s">
+                                        <a href="{% url 'about' %}" class="theme-btn">About More<i
+                                                class="fas fa-arrow-right"></i></a>
+                                        <a href="{% url 'services' %}" class="theme-btn2">Learn More<i
+                                                class="fas fa-arrow-right"></i></a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-single" style="background-image: url({% static 'img/custom/sliders/slider2.webp' %});">
+                    <div class="container">
+                        
+                        <div class="row align-items-center">
+                            <div class="col-md-12 col-lg-6">
+                                <div class="hero-content">
+                                    <h6 class="hero-sub-title" data-animation="fadeInUp" data-delay=".25s">
+                                        <i class="far fa-house-chimney-heart"></i> Where Care Feels Like Home.
+                                    </h6>
+                                    <h1 class="hero-title" data-animation="fadeInRight" data-delay=".50s">
+                                        <span>Compassionate</span> and Professional Care
+                                    </h1>
+                                    <p data-animation="fadeInLeft" data-delay=".75s">
+                                       We bring expert care to the place <br>
+													you love most — your home.<br>
+                                                    Our team supports you like family, <br>
+													with warmth, respect, and trust.
+                                    </p>
+                                    <div class="hero-btn" data-animation="fadeInUp" data-delay="1s">
+                                         <a href="{% url 'about' %}" class="theme-btn">About More<i
+                                                class="fas fa-arrow-right"></i></a>
+                                        <a href="{% url 'services' %}" class="theme-btn2">Learn More<i
+                                                class="fas fa-arrow-right"></i></a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+              
+            </div>
+        </div>
+        <!-- hero area end -->
+
+        <style>
+            .feature-item {
+            will-change: transform, opacity;
+            perspective: 1000px;
+}
+        </style>
+
+       <!-- feature area -->
+<div class="feature-area2 pt-100">
+    <div class="container">
+        <div class="feature-wrapper">
+            <div class="row g-4">
+                <!-- Feature 1 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="feature-item">
+                        <span class="count">01</span>
+                        <div class="feature-icon">
+                            <img src="{% static 'img/custom/icon/nurse.svg' %}" alt="Skilled Team">
+                        </div>
+                        <div class="feature-content">
+                            <h4>Skilled & Compassionate Staff</h4>
+                            <p>Our certified RNs, LPNs, CNAs, and HHAs are trained to deliver professional, reliable, and heartfelt care every day.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Feature 2 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="feature-item" >
+                        <span class="count">02</span>
+                        <div class="feature-icon">
+                            <img src="{% static 'img/custom/icon/institute.svg' %}" alt="Licensed Agency">
+                        </div>
+                        <div class="feature-content">
+                            <h4>Licensed & Trusted Agency</h4>
+                            <p>Aaron Homes is fully licensed and bonded—ensuring your loved ones are in the hands of a certified and reputable provider.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Feature 3 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="feature-item">
+                        <span class="count">03</span>
+                        <div class="feature-icon">
+                            <img src="{% static 'img/custom/icon/money.svg' %}" alt="Affordable Plans">
+                        </div>
+                        <div class="feature-content">
+                            <h4>Affordable & Flexible Plans</h4>
+                            <p>We offer both insurance-covered and private-pay options, making quality home care accessible to everyone.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Feature 4 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="feature-item">
+                        <span class="count">04</span>
+                        <div class="feature-icon">
+                            <img src="{% static 'img/custom/icon/support.svg' %}" alt="24/7 Support">
+                        </div>
+                        <div class="feature-content">
+                            <h4>24/7 Support & Emergency Care</h4>
+                            <p>Whether it’s a holiday, weekend, or midnight concern—our team is available around the clock to provide urgent assistance.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- feature area end -->
+
+
+
+        <!-- about area -->
+        <div class="about-area py-100">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-6">
+                        <div class="about-left" >
+                            <div class="about-img">
+                                <div class="row">
+                                    <div class="col-6">
+                                        <img class="img-1" src="{% static 'img/custom/about/01.jpg' %}" alt="">
+                                        <!-- <div class="about-experience">
+                                            <h5>30<span>+</span></h5>
+                                            <p>Years Of Experience</p>
+                                        </div> -->
+                                    </div>
+                                    <div class="col-6">
+                                        <div class="img-2">
+                                            <img src="{% static 'img/custom/about/02.jpg' %}" alt="">
+                                        </div>
+                                        <div class="img-3">
+                                            <img src="{% static 'img/custom/about/03.jpg' %}" alt="">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="about-right" >
+                            <div class="site-heading mb-3">
+                                <span class="site-title-tagline"><i class="far fa-house-chimney-heart"></i> About Us</span>
+                                <h2 class="site-title">We Are The Best and Expert <span>For Senior</span> Care</h2>
+                            </div>
+                            <p class="about-text">
+                               Welcome to Aaron Homes Health Services. We believe that quality care should feel like family.
+                               At Aaron Homes, our goal is to support your health journey through reliable, compassionate,
+                               and professional services that prioritize your comfort and well-being. Whether you are recovering
+                               from an illness or simply need extra support, we are here for you—every step of the way.
+                            </p>
+                            <div class="about-content">
+                                <div class="row g-3">
+                                    <div class="col-md-6">
+                                        <div class="about-item">
+                                            <div class="icon">
+                                                <img src="{% static 'img/custom/icon/team.svg' %}" alt="">
+                                            </div>
+                                            <div class="content">
+                                                <h6>Our Experts Nurse</h6>
+                                                <p>Licensed RNs and LPNs provide skilled, compassionate care tailored to your needs.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div class="about-item">
+                                            <div class="icon">
+                                                <img src="{% static 'img/custom/icon/support-2.svg' %}" alt="">
+                                            </div>
+                                            <div class="content">
+                                                <h6>24/7 Live Support</h6>
+                                                <p>Day or night, weekends or holidays — we’re always available when you need us most.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <a href="{% url 'about' %}" class="theme-btn">Discover More<i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- about area end -->
+
+
+   
+
+
+        <!-- service area -->
+        <div class="service-area2 py-100">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-8 mx-auto">
+                        <div class="site-heading text-center">
+                            <span class="site-title-tagline"><i class="far fa-house-chimney-heart"></i>Our Services</span>
+                            <h2 class="site-title">We Believe Everyone Deserves <span>Our Quality Care</span></h2>
+                        </div>
+                    </div>
+                </div>
+                <div class="row g-4">
+                   {% for service in services %}
+                        <div class="col-md-6 col-lg-4 d-flex flex-column">
+                            <div class="service-item h-100 wow fadeInUp" data-wow-delay=".{{ forloop.counter0 }}s">
+                                <span class="count">{{ forloop.counter|add:"0"|stringformat:"02d" }}</span>
+                                
+                                <div class="service-img">
+                                    {% if service.image %}
+                                        <img src="{{ service.image.url }}" alt="{{ service.title }}">
+                                    {% else %}
+                                        <img src="{% static 'img/custom/sliders/slider2.webp' %}" alt="{{ service.title }}">
+                                    {% endif %}
+                                </div>
+
+                                <div class="service-info">
+                                    <div class="service-icon">
+                                        <i  class="text-white {{ service.icon_class }}"></i>
+                                    </div>
+                                    <div class="service-content">
+                                        <h4 class="service-title">
+                                            <a href="{{service.get_service_url }}">{{ service.title }}</a>
+                                        </h4>
+                                        <p class="service-text" style="word-break:break-all;word-spacing: 5px;">
+                                            {{ service.description|truncatechars:100 }}
+                                        </p>
+                                        <a href="{{service.get_service_url }}" class="theme-btn">
+                                            Details <i class="fas fa-arrow-right"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        {% endfor %}
+
+                  
+                   
+                 
+                 
+                    <div class="col-md-12 d-flex justify-content-center">
+                        <a href="{% url 'services' %}" class="theme-btn2">View All <i class="fas fa-arrow-right"></i></a>
+                       
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- service area end -->
+
+
+
+    {% comment %}
+        <!-- testimonial-area -->
+        <div class="testimonial-area testimonial-bg pt-80 pb-60">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-4">
+                        <div class="site-heading wow fadeInDown" data-wow-delay=".25s">
+                            <span class="site-title-tagline"><i class="far fa-house-chimney-heart"></i> Testimonials</span>
+                                <h2 class="site-title text-white">What Our Clients <span>Say About Us</span></h2>
+                                <p class="text-white">
+                                    We’re proud to support families with compassionate, dependable care. Hear from real clients who trust Aaron Homes for their home health needs.
+                                </p>
+                            <a href="{% url 'contact' %}" class="theme-btn mt-30">Know More <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <div class="col-lg-8">
+                        <div class="testimonial-slider owl-carousel owl-theme wow fadeInUp" data-wow-delay=".25s">
+                            <div class="testimonial-item">
+                                <div class="testimonial-quote">
+                                    <span class="testimonial-quote-icon"><i class="fal fa-quote-right"></i></span>
+                                    <div class="testimonial-shadow-icon">
+                                        <img src="{% static 'img/custom/icon/quote.svg' %}" alt="">
+                                    </div>
+                                    <p>
+                                        Aaron Homes provided gentle, attentive care when my mother needed post-surgery support. The nurses felt like part of our family.
+                                    </p>
+                                    <div class="testimonial-rate">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                    </div>
+                                </div>
+                                <div class="testimonial-content">
+                                    <div class="testimonial-author-img">
+                                         <img src="https://placehold.co/100x100" alt="testimonial-name">
+                                    </div>
+                                    <div class="testimonial-author-info">
+                                        <h4>Niesha Phips</h4>
+                                        <p>Customer</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="testimonial-item">
+                                <div class="testimonial-quote">
+                                    <span class="testimonial-quote-icon"><i class="fal fa-quote-right"></i></span>
+                                    <div class="testimonial-shadow-icon">
+                                        <img src="{% static 'img/custom/icon/quote.svg' %}" alt="">
+                                    </div>
+                                    <p>
+                                        They matched us with the perfect caregiver for my father. He’s happier, more comfortable, and we have peace of mind knowing he’s in good hands.
+                                    </p>
+                                    <div class="testimonial-rate">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                    </div>
+                                </div>
+                                <div class="testimonial-content">
+                                    <div class="testimonial-author-img">
+                                        <img src="https://placehold.co/100x100" alt="testimonial-name">
+                                    </div>
+                                    <div class="testimonial-author-info">
+                                        <h4>Daniel Porter</h4>
+                                        <p>Customer</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="testimonial-item">
+                                <div class="testimonial-quote">
+                                    <span class="testimonial-quote-icon"><i class="fal fa-quote-right"></i></span>
+                                    <div class="testimonial-shadow-icon">
+                                        <img src="{% static 'img/custom/icon/quote.svg' %}" alt="">
+                                    </div>
+                                    <p>
+                                        I was impressed by their professionalism and kindness. The 24/7 support was a lifesaver for our family during a difficult time.
+                                    </p>
+                                    <div class="testimonial-rate">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                    </div>
+                                </div>
+                                <div class="testimonial-content">
+                                    <div class="testimonial-author-img">
+                                       <img src="https://placehold.co/100x100" alt="testimonial-name">
+                                    </div>
+                                    <div class="testimonial-author-info">
+                                        <h4>Ebony Swihart</h4>
+                                        <p>Customer</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="testimonial-item">
+                                <div class="testimonial-quote">
+                                    <span class="testimonial-quote-icon"><i class="fal fa-quote-right"></i></span>
+                                    <div class="testimonial-shadow-icon">
+                                        <img src="{% static 'img/custom/icon/quote.svg' %}" alt="">
+                                    </div>
+                                    <p>
+                                       The staff at Aaron Homes truly care. From medication reminders to companionship, they go above and beyond.
+                                    </p>
+                                    <div class="testimonial-rate">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                    </div>
+                                </div>
+                                <div class="testimonial-content">
+                                    <div class="testimonial-author-img">
+                                       <img src="https://placehold.co/100x100" alt="testimonial-name">
+                                    </div>
+                                    <div class="testimonial-author-info">
+                                        <h4>Loreta Jones</h4>
+                                        <p>Customer</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- testimonial-area end -->
+
+        {% endcomment %} 
+
+
+
+           <!-- cta-area -->
+        <div class="cta-area my-0">
+            <div class="cta-wrap">
+                <div class="col-lg-6 mx-auto">
+                    <div class="cta-content">
+                        <h1>Compassionate <span>Senior Care</span> You Can Trust</h1>
+                        <p>
+                            At our agency, we prioritize dignity, comfort, and quality of life for every senior we serve. With experienced caregivers
+                             and personalized support, your loved ones are in caring, capable hands.
+                        </p>
+                        <a href="{% url 'contact' %}" class="theme-btn">Contact Now<i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- cta-area end -->
+
+
+       
+    
+
+
+
+
+
+{% endblock %}

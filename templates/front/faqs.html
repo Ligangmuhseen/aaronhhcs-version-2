@@ -1,0 +1,146 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+
+
+<style>
+    .faq-content:hover {
+  transform: scale(1.01) !important;
+  transition: transform 0.3s ease !important;
+}
+
+</style>
+
+
+
+ <!-- breadcrumb -->
+       {% include 'includes/breadcrumb-bg.html' %}
+            <div class="container">
+                <h2 class="breadcrumb-title">Faq's</h2>
+                <ul class="breadcrumb-menu">
+                    <li><a href="{% url 'home' %}">Home</a></li>
+                    <li class="active">Faq's</li>
+                </ul>
+            </div>
+        </div>
+        <!-- breadcrumb end -->
+
+
+        <!-- faq area -->
+        <div class="faq-area pt-100 pb-80">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-6">
+                        <div class="faq-content">
+                            <div class="site-heading mb-3">
+                                <span class="site-title-tagline"><i class="far fa-house-chimney-heart"></i> Faq's</span>
+                                <h2 class="site-title my-3">Get the answers <span>you need </span> about our senior care</h2>
+                                 
+                            </div>
+                            <p class="mb-3">
+                                Reach out today to learn more about our personalized services, schedule a free visit, or speak with a care specialist.
+
+
+                            </p>
+                           
+                            <a href="{% url 'contact' %}" class="theme-btn mt-2">Have Any Question ?</a>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="accordion wow fadeInRight" data-wow-delay=".25s" id="accordionExample">
+                            <div class="accordion-item">
+                                <h2 class="accordion-header" id="headingOne">
+                                    <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                                        <span><i class="far fa-question"></i></span>   What types of care services do you offer ?
+                                    </button>
+                                </h2>
+                                <div id="collapseOne" class="accordion-collapse collapse show"
+                                    aria-labelledby="headingOne" data-bs-parent="#accordionExample">
+                                    <div class="accordion-body">
+                                       We provide a wide range of services including personal care, recovery care,
+                                        companion care, and skilled medical nursing. Our offerings include assistance
+                                         with daily living, medication reminders, mobility support, wound care, and more—tailored to each client's individual needs.
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <h2 class="accordion-header" id="headingTwo">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                                        <span><i class="far fa-question"></i></span> How do you ensure the safety of clients in their homes ?
+                                    </button>
+
+                                </h2>
+                                <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo"
+                                    data-bs-parent="#accordionExample">
+                                    <div class="accordion-body">
+                                       Safety is a top priority. Our caregivers are fully trained, background-checked, and insured. We conduct home assessments, develop personalized care plans,
+                                        and provide ongoing supervision to ensure a safe and supportive environment at all times.
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <h2 class="accordion-header" id="headingThree">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#collapseThree" aria-expanded="false"
+                                        aria-controls="collapseThree">
+                                        <span><i class="far fa-question"></i></span>  Can I schedule a consultation or in-home assessment ?
+                                    </button>
+                                </h2>
+                               
+
+                                <div id="collapseThree" class="accordion-collapse collapse"
+                                    aria-labelledby="headingThree" data-bs-parent="#accordionExample">
+                                    <div class="accordion-body">
+                                       Yes, we offer complimentary in-home consultations to better understand your needs. During the assessment, we evaluate the home environment and develop a tailored care plan based on medical, personal, and lifestyle preferences.
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <h2 class="accordion-header" id="headingFour">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#collapseFour" aria-expanded="false"
+                                        aria-controls="collapseFour">
+                                        <span><i class="far fa-question"></i></span>  How are care plans customized for each client ?
+                                    </button>
+                                </h2>
+
+                               
+
+                                <div id="collapseFour" class="accordion-collapse collapse"
+                                    aria-labelledby="headingFour" data-bs-parent="#accordionExample">
+                                    <div class="accordion-body">
+                                       Each care plan is uniquely designed after a thorough consultation with the client and their family. We take into account medical conditions, personal routines, emotional needs, and cultural preferences to ensure the most effective and compassionate care.
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <h2 class="accordion-header" id="headingFive">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#collapseFive" aria-expanded="false"
+                                        aria-controls="collapseFive">
+                                        <span><i class="far fa-question"></i></span>    What types of activities and engagement do you provide ?
+                                    </button>
+                                </h2>
+                               
+                                <div id="collapseFive" class="accordion-collapse collapse"
+                                    aria-labelledby="headingFive" data-bs-parent="#accordionExample">
+                                    <div class="accordion-body">
+                                      Our companion care services include one-on-one conversations, light activities, assistance with hobbies, community outings, and emotional support. We aim to reduce loneliness, enhance mental well-being, and keep clients actively engaged in life.
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- faq area end -->
+
+
+
+
+
+{% endblock %}
